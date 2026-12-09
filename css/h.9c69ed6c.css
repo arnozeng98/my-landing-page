@@ -208,7 +208,7 @@ nav a:hover {
 }
 .container {
   position: relative;
-  width: min(calc(100% - 48px), 1000px);
+  width: min(calc(100% - 96px), 1000px);
   margin: 0 auto;
   height: 100%;
   padding: 20px 0;
