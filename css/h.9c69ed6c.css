@@ -309,7 +309,7 @@ nav a:hover {
   gap: 20px;
 }
 .projects .project-card {
-  display: block;
+  display: flex;
   min-width: 0;
   border-radius: 12px;
   outline-offset: 4px;
