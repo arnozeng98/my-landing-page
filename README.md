@@ -8,7 +8,8 @@ A modern, responsive personal landing page website for showcasing professional p
 - **Interactive UI**: Dynamic elements with smooth animations and transitions
 - **Canvas Background**: Beautiful starry background with interactive particle effects
 - **Custom Typography**: Utilizing the "Nekotora" custom font family for unique styling
-- **Skills Visualization**: Visual representation of skills with progress bars
+- **Skills Overview**: Resume-aligned technologies grouped by engineering and AI
+  domains
 - **Modern CSS**: Organized styling with modular CSS architecture
 - **Cross-browser Compatibility**: Works on all major browsers
 - **Analytics Integration**: Includes Google Analytics for visitor tracking
